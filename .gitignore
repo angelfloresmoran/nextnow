@@ -1,0 +1,11 @@
+# Configuración sensible
+db/connect.php
+.env
+
+# Archivos temporales
+*.log
+/vendor/
+/node_modules/
+
+# Backups
+*.sql
